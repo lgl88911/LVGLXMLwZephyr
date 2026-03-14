@@ -66,7 +66,7 @@
 			mipi-max-frequency = <80000000>;
 			reg = <0>;
 			pixel-format = <ILI9XXX_PIXEL_FORMAT_RGB565>;
-			rotation = <0>;
+			rotation = <90>;
 			width = <240>;
 			height = <320>;
 			display-inversion;
@@ -98,7 +98,7 @@
 		status = "okay";
 		compatible = "focaltech,ft5336";
 		reg = <0x38>;
-		int-gpios = <&gpio0 20 GPIO_ACTIVE_LOW>;
+		int-gpios = <&gpio0 4 GPIO_ACTIVE_LOW>;
 		reset-gpios = <&gpio0 13 GPIO_ACTIVE_LOW>;
 		swapped-x-y;
 	};
@@ -111,7 +111,7 @@
 	pinctrl-0 = <&spim2_default>;
 	pinctrl-names = "default";
 	cs-gpios = <&gpio0 2 GPIO_ACTIVE_LOW>,
-				<&gpio0 19 GPIO_ACTIVE_LOW>;   // SDHC的CS引脚
+				<&gpio0 5 GPIO_ACTIVE_LOW>;   // SDHC的CS引脚
 /*
 	cs-gpios = <&gpio0 39 GPIO_ACTIVE_LOW>,  // ST7789V的CS引脚
 				<&gpio0 19 GPIO_ACTIVE_LOW>;   // SDHC的CS引脚

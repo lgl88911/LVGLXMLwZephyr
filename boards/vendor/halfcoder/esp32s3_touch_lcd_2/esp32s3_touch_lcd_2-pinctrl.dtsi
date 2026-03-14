@@ -20,10 +20,10 @@
 
 	spim2_default: spim2_default {
 		group1 {
-			pinmux = <SPIM2_SCLK_GPIO35>,<SPIM2_MISO_GPIO45>;
+			pinmux = <SPIM2_SCLK_GPIO12>,<SPIM2_MISO_GPIO45>;
 		};
 		group2 {
-			pinmux = <SPIM2_MOSI_GPIO36>;
+			pinmux = <SPIM2_MOSI_GPIO11>;
 			output-low;
 		};
 	};
